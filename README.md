@@ -1,1 +1,3 @@
-# baitapchukyso
+BÀI TẬP 2: CHỮ KÝ SỐ TRONG FILE PDF
+
+Bùi Ngọc Anh k225510201001
