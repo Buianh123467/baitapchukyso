@@ -14,4 +14,3 @@ Ta sẽ thực hiện tạo Signature field (AcroForm) và reserve vùng /Conten
 Sau khi chạy lệnh python sign_pdf.py thì các bước trên đã được thực hiện và tạo ra một file mới đã được ký chữ ký số hợp lệsigned_output.pdf
 
 Đây là kết quả sau khi chạy file sign_pdf.py: Tạo ra một file tên signed_output.pdf có chữ ký số
-<img width="852" height="579" alt="Image" src="https://github.com/user-attachments/assets/f277e4b5-1ce7-4b84-acae-5321117aecca" />
